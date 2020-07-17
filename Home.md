@@ -117,3 +117,13 @@ Information about current career's taxes can be retrieved with `Esse3API.tasse()
 | -------------- | -------- |
 | importo_dovuto | `float`  |
 | semaforo       | `string` |
+
+### Profile picture
+
+`Esse3API.propic()` returns raw image data from requests. It can be used to save the profile picture to a file like this:
+
+```python
+with open('propic', 'wb') as f:
+    api.propic().decode_content = True
+    shutil.copyfileobj(api.propic(), f) 
+```
