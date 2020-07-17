@@ -1,0 +1,1 @@
+This endpoint is to change a student's career. Since student accounts are (clearly) not activated for this endpoint, it hasn't been implemented in this library.
