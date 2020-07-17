@@ -9,7 +9,7 @@ The whole thing revolves around an instance of the class `Esse3API` (located in 
 ```python
 import Esse3Api.api as esse3
 
-api = Esse3API('https://example.com/e3rest/api/', user, password)
+api = esse3.Esse3API('https://example.com/e3rest/api/', user, password)
 ```
 
 Many known endpoints are already provided via the `endpoint` module. You can access them like this:
@@ -17,13 +17,13 @@ Many known endpoints are already provided via the `endpoint` module. You can acc
 ```python
 import Esse3Api.endpoint
 
-api = Esse3API(Esse3Api.endpoint.endpoints['UNIPI']['url'], user, password)
+api = esse3.Esse3API(Esse3Api.endpoint.endpoints['UNIPI']['url'], user, password)
 ```
 
 You can also prompt the user to select their University:
 
 ```python
-url = Esse3Api.endpoint.prompt()
+url = esse3.Esse3Api.endpoint.prompt()
 ```
 
 Once the `Esse3API` object is created, it automatically tries to login to the API. If it fails, an exception is risen.
